@@ -28,6 +28,7 @@ padding:15px;}
   border-radius: 35%;}
 
 video {width: 750px;}
+
 a:link, a:visited {
   background-color: #7337AB;
   color: white;
@@ -36,4 +37,8 @@ a:link, a:visited {
   text-decoration: none;
   display: inline-block;}
 
-footer {background-color: #58307D;}
+#projects
+{
+  display: flex;
+  flex-direction: column;
+}
