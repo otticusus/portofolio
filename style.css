@@ -2,10 +2,13 @@ body {background-color: #7337AB;
 color: white;}
 
 h1{color: #FF6D00;
-font-family:boom bink regular;}
+font-family:Norse, bold;}
 
-nav{color: black;
-padding:15px;}
+nav{display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: black;
+  padding:15px;}
 
 #Logo
 {display: flex;
@@ -29,13 +32,24 @@ padding:15px;}
 
 video {width: 750px;}
 
+.pictures{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
 a:link, a:visited {
-  background-color: #7337AB;
-  color: white;
-  padding: 15px 25px;
+  background-color: #5e2d8c;
+  color: #FF6D00;
+  padding: 25px;
+  height: 15px;
+  font-size: x-large;
+  font-family: boom bink regular;
   text-align: center;
   text-decoration: none;
+  border-radius: 45%;
   display: inline-block;}
+
 
 #projects
 {
