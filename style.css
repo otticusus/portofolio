@@ -4,6 +4,13 @@ color: white;}
 h1{color: #FF6D00;
 font-family:Norse, bold;}
 
+p {
+  font-family: "Prompt", sans-serif;
+  font-weight: 450;
+  font-style: normal;
+}
+
+
 nav{display: flex;
   justify-content: space-around;
   align-items: center;
