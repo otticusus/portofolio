@@ -1,0 +1,97 @@
+body{font-family: calibri;}
+header{background-color:  #94BEE6;
+font-family: century gothic;
+padding: 5px;
+text-align: center;}
+
+.navbar ul{
+    list-style-type: none;
+    background-color: rgb(0, 0, 0);
+    padding: 0px;
+    margin: 0px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    overflow: hidden;
+    
+
+}
+ 
+.navbar a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+ 
+.navbar a:hover{
+    background-color: rgb(26, 26, 26);
+}
+ 
+.navbar li{
+    float: left;
+}
+ 
+.navbar{
+    position: relative;
+    top: -333;
+}
+
+.Logo{display: flex;
+flex-direction: column;
+align-items: center;
+;}
+.about{width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    border: 5px solid ;
+    background-color: #94BEE6;}
+div.gallery{
+    border: 1px solid #ccc
+}
+div.gallery:hover {
+    border: 1px solid #777
+}
+div.gallery img{
+     width: 100%;
+    height: auto;
+    }
+div.desc{
+    padding: 15px;
+    text-align: center;
+}
+*{
+    box-sizing: border-box;
+}
+.responsive {
+    padding: 0 6px;
+    float: left;
+    width: 24,99999%;
+}
+@media only screen and (max-width: 6240px) {
+    .responsive{
+        width: 49.99999%;
+        margin: 6px 0;
+    }
+}
+@media only screen and (max-width:px) {
+    .responsive{
+        width: 100%;
+    }
+}
+.clearfix:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+table,th,td{
+    border: 1px solid black;
+}
+td{height: 20px;}
+.maps{width: 650px;
+    margin: 30px auto;
+    padding: 20px;
+    border: 5px solid ;
+    background-color: #94BEE6;}
+video {width: 6240;}
+
+
